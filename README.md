@@ -202,6 +202,7 @@ claude
 | [**Claude Code Showcase**](https://github.com/ChrisWiles/claude-code-showcase) | Comprehensive project config — hooks, skills, agents, commands, GitHub Actions | ![Stars](https://img.shields.io/badge/⭐-5.4k-FFD700?style=flat-square) |
 | [**Claude Code Hooks Mastery**](https://github.com/disler/claude-code-hooks-mastery) | Master hooks with sub-agents, meta-agent, team-based validation | ![Stars](https://img.shields.io/badge/⭐-3.1k-FFD700?style=flat-square) |
 | [**Commands (wshobson)**](https://github.com/wshobson/commands) | Production-ready slash commands collection for Claude Code | ![Stars](https://img.shields.io/badge/⭐-2k-FFD700?style=flat-square) |
+| [**100x Engineer Skill**](https://github.com/DeadInternetStudios/100x-engineer-skill) | Skill collection that plans work before coding and verifies it with tests and formal checks | ![Stars](https://img.shields.io/badge/⭐-763-FFD700?style=flat-square) |
 | [**Superpowers Skills**](https://github.com/obra/superpowers-skills) | Community-editable skills for the Superpowers plugin | ![Community](https://img.shields.io/badge/🌍-Community-00BCD4?style=flat-square) |
 | [**Superpowers Lab**](https://github.com/obra/superpowers-lab) | Experimental skills — new techniques and tools | ![Experimental](https://img.shields.io/badge/🧪-Experimental-orange?style=flat-square) |
 | [**Superpowers Marketplace**](https://github.com/obra/superpowers-marketplace) | Curated plugin marketplace for Superpowers | ![Marketplace](https://img.shields.io/badge/🛒-Marketplace-success?style=flat-square) |
